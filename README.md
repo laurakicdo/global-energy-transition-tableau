@@ -12,14 +12,14 @@ Interactive Tableau BI dashboard analyzing 25 years of global electricity genera
 
 Global electricity demand has doubled since 2000—surpassing **30,000 TWh** annually—creating a dual challenge for energy systems: scaling power generation to support economic growth while rapidly cutting grid carbon intensity. 
 
-This interactive Business Intelligence dashboard evaluates **25 years of global electricity generation, clean energy adoption, and carbon intensity across 220 countries (2000–2024)** using data from *Our World in Data (OWID)*. Designed for energy analysts, sustainability teams, and policy stakeholders, the tool enables users to benchmark national grids, track historical fuel-mix shifts, and run dynamic target-gap scenarios.
+This interactive Business Intelligence dashboard evaluates **25 years of global electricity generation, clean energy adoption, and carbon intensity across 220 countries (2000–2024)** using data from *Our World in Data (OWID)*. Designed for energy analysts, sustainability teams, and policy stakeholders.
 
 ---
 
 ## Key Analytical Insights
 
-* **Renewables Are Scaling Rapidly, Yet Fossil Fuels Still Dominate Total Volume:** Wind and solar generation grew exponentially after 2010, pushing global average renewable electricity share past **34%**, while coal and natural gas remain the largest sources of total generation capacity.
-* **Grid Decarbonization Accelerates as Clean Share Crosses ~35%:** Global average carbon intensity remained relatively flat near **~470–480 gCO₂eq/kWh** through 2017 before declining steadily toward **~420 gCO₂eq/kWh** as wind and solar displaced coal in major power markets.
+* **Renewables Are Scaling Rapidly, Yet Fossil Fuels Still Dominate Total Volume:** Wind and solar generation grew exponentially after 2010, pushing global average renewable electricity share past **38%**, while coal and natural gas remain the largest sources of total generation capacity.
+* **Grid Decarbonization Accelerates as Country-Average Clean Share Crosses ~35%:** Across the 220 analyzed nations, unweighted average carbon intensity remained relatively flat near ~475–485 gCO₂eq/kWh through 2017 before declining steadily toward ~420 gCO₂eq/kWh by 2024 as average national renewable shares climbed from ~30% past 38%.
 * **Wide Target Gaps Among Top Power Producers (2024):** Under a 50% renewable electricity benchmark, hydro- and wind-leading economies like Brazil (+37 pp), Canada (+14 pp), and Germany (+9 pp) exceed the target, whereas major industrial producers—including China (-16 pp), the United States (-26 pp), and India (-30 pp)—still face substantial grid transformation to close the gap.
 
 ---
@@ -46,5 +46,5 @@ This interactive Business Intelligence dashboard evaluates **25 years of global 
 ---
 
 ## Tools Used
-* **Tableau Public** (Data modeling, pivoting, LOD/table calculations, interactive parameters, cross-filtering actions, executive dashboard design)
+* **Tableau Public** (Data modeling, pivoting, table calculations, interactive parameters, cross-filtering actions, executive dashboard design)
 * **Our World in Data (OWID)** (Open-source global energy & emissions data)
